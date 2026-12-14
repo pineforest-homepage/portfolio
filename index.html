@@ -622,7 +622,7 @@ footer{padding:24px 0 40px;font-size:12px;color:var(--dim)}
     sb.disabled=true;msg.textContent='보내는 중…';
     var ac=window.AbortController?new AbortController():null,tm=setTimeout(function(){if(ac)ac.abort()},20000);
     fetch('https://api.web3forms.com/submit',{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},signal:ac?ac.signal:undefined,
-      body:JSON.stringify({access_key:'784ac197-564f-43eb-93b6-7e747a83e0f1',name:el.name.value,email:el.email.value,message:el.message.value,subject:'[포트폴리오] '+el.name.value+'님 문의',from_name:'포트폴리오 사이트',botcheck:''})})
+      body:JSON.stringify({access_key:'784ac197-564f-43eb-93b6-7e747a83e0f1',name:el.name.value,email:el.email.value,message:el.message.value,subject:'[포트폴리오] '+el.name.value+'님 문의',from_name:'포트폴리오 사이트'})})
     .then(function(r){return r.json().catch(function(){return {}}).then(function(j){if(!r.ok||!j.success)throw (j.message||('HTTP '+r.status));})})
     .then(function(){f.reset();msg.textContent='보냈습니다. 확인하고 바로 회신드릴게요';})
     .catch(function(why){
