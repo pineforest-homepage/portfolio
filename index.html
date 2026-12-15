@@ -206,6 +206,11 @@ h1,h2,h3,p{margin:0}
 .doc dl{margin:0;display:grid;grid-template-columns:70px 1fr;gap:7px 12px}
 .doc dt{color:var(--ink);font-size:12px;font-weight:700;padding-top:1px}
 .doc dd{margin:0;color:var(--sub);line-height:1.55}
+.case.doc{display:flex;flex-direction:column}
+.doc .doc-h{font-size:15px;margin:4px 0 20px}
+.doc dl{row-gap:14px}
+.doc dl+.doc-q{margin:22px 0 0;padding:14px 16px}
+.doc .case-t{margin-top:auto!important;padding-top:22px;line-height:1.65}
 .doc-q{margin:0 0 10px;padding:10px 14px;border-left:2px solid var(--accent);background:var(--bg);border-radius:0 8px 8px 0;color:var(--ink);line-height:1.65;font-size:13px}
 .site{position:relative;display:block;border-radius:10px;overflow:hidden;border:1px solid var(--line)}
 .site img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;object-position:top;transition:transform .4s}
